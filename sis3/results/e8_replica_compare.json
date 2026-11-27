@@ -1,0 +1,450 @@
+{
+ "no-replica-idle": {
+  "writes": {
+   "side_result": null,
+   "label": "e8-no-replica-idle-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1591,
+     "tps": 39.8,
+     "mean": 1.828,
+     "p50": 1.627,
+     "p95": 2.683,
+     "p99": 4.668,
+     "max": 31.01,
+     "lag_p99": 0.722
+    },
+    "update": {
+     "n": 199,
+     "tps": 5.0,
+     "mean": 1.716,
+     "p50": 1.619,
+     "p95": 3.168,
+     "p99": 4.38,
+     "max": 4.51,
+     "lag_p99": 0.58
+    },
+    "delete": {
+     "n": 181,
+     "tps": 4.5,
+     "mean": 1.758,
+     "p50": 1.573,
+     "p95": 2.466,
+     "p99": 3.607,
+     "max": 23.43,
+     "lag_p99": 0.555
+    }
+   },
+   "all": {
+    "n": 1971,
+    "tps": 49.3,
+    "p50": 1.624,
+    "p95": 2.685,
+    "p99": 4.514,
+    "max": 31.01
+   },
+   "pgbench_latency_avg": 1.748,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e8-no-replica-idle-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 37911,
+     "tps": 947.8,
+     "mean": 0.669,
+     "p50": 0.559,
+     "p95": 0.943,
+     "p99": 1.722,
+     "max": 80.35,
+     "lag_p99": 0.475
+    },
+    "list": {
+     "n": 2039,
+     "tps": 51.0,
+     "mean": 0.843,
+     "p50": 0.759,
+     "p95": 1.183,
+     "p99": 2.088,
+     "max": 30.72,
+     "lag_p99": 0.515
+    }
+   },
+   "all": {
+    "n": 39950,
+    "tps": 998.8,
+    "p50": 0.568,
+    "p95": 0.972,
+    "p99": 1.749,
+    "max": 80.35
+   },
+   "pgbench_latency_avg": 0.573,
+   "stderr": ""
+  }
+ },
+ "replica-idle": {
+  "writes": {
+   "side_result": null,
+   "label": "e8-replica-idle-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1594,
+     "tps": 39.9,
+     "mean": 1.694,
+     "p50": 1.524,
+     "p95": 2.448,
+     "p99": 5.164,
+     "max": 36.66,
+     "lag_p99": 0.649
+    },
+    "update": {
+     "n": 166,
+     "tps": 4.2,
+     "mean": 1.481,
+     "p50": 1.415,
+     "p95": 2.246,
+     "p99": 3.748,
+     "max": 3.75,
+     "lag_p99": 0.434
+    },
+    "delete": {
+     "n": 201,
+     "tps": 5.0,
+     "mean": 1.563,
+     "p50": 1.473,
+     "p95": 2.129,
+     "p99": 2.842,
+     "max": 17.54,
+     "lag_p99": 0.41
+    }
+   },
+   "all": {
+    "n": 1961,
+    "tps": 49.0,
+    "p50": 1.51,
+    "p95": 2.371,
+    "p99": 4.565,
+    "max": 36.66
+   },
+   "pgbench_latency_avg": 1.522,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e8-replica-idle-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 40,
+   "port": 5434,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 37967,
+     "tps": 949.2,
+     "mean": 0.632,
+     "p50": 0.556,
+     "p95": 0.944,
+     "p99": 1.767,
+     "max": 73.82,
+     "lag_p99": 0.475
+    },
+    "list": {
+     "n": 2018,
+     "tps": 50.5,
+     "mean": 0.859,
+     "p50": 0.76,
+     "p95": 1.212,
+     "p99": 2.095,
+     "max": 68.92,
+     "lag_p99": 0.443
+    }
+   },
+   "all": {
+    "n": 39985,
+    "tps": 999.6,
+    "p50": 0.564,
+    "p95": 0.971,
+    "p99": 1.783,
+    "max": 73.82
+   },
+   "pgbench_latency_avg": 0.551,
+   "stderr": ""
+  }
+ },
+ "no-replica-job": {
+  "writes": {
+   "side_result": null,
+   "label": "e8-no-replica-job-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1548,
+     "tps": 38.7,
+     "mean": 2.909,
+     "p50": 2.535,
+     "p95": 5.349,
+     "p99": 7.383,
+     "max": 69.98,
+     "lag_p99": 0.258
+    },
+    "update": {
+     "n": 185,
+     "tps": 4.6,
+     "mean": 2.561,
+     "p50": 2.219,
+     "p95": 5.545,
+     "p99": 7.678,
+     "max": 7.74,
+     "lag_p99": 0.244
+    },
+    "delete": {
+     "n": 192,
+     "tps": 4.8,
+     "mean": 2.532,
+     "p50": 2.192,
+     "p95": 5.19,
+     "p99": 8.066,
+     "max": 8.35,
+     "lag_p99": 0.256
+    }
+   },
+   "all": {
+    "n": 1925,
+    "tps": 48.1,
+    "p50": 2.468,
+    "p95": 5.345,
+    "p99": 7.383,
+    "max": 69.98
+   },
+   "pgbench_latency_avg": 2.793,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e8-no-replica-job-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 37788,
+     "tps": 944.7,
+     "mean": 0.638,
+     "p50": 0.478,
+     "p95": 1.611,
+     "p99": 3.103,
+     "max": 83.73,
+     "lag_p99": 0.26
+    },
+    "list": {
+     "n": 1979,
+     "tps": 49.5,
+     "mean": 0.87,
+     "p50": 0.664,
+     "p95": 2.261,
+     "p99": 4.221,
+     "max": 21.12,
+     "lag_p99": 0.239
+    }
+   },
+   "all": {
+    "n": 39767,
+    "tps": 994.2,
+    "p50": 0.487,
+    "p95": 1.645,
+    "p99": 3.178,
+    "max": 83.73
+   },
+   "pgbench_latency_avg": 0.594,
+   "stderr": ""
+  },
+  "job": {
+   "side_result": null,
+   "label": "e8-no-replica-job-job",
+   "variant": "job",
+   "clients": 1,
+   "rate": null,
+   "duration": 50,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "job": {
+     "n": 57,
+     "tps": 1.1,
+     "mean": 878.558,
+     "p50": 885.896,
+     "p95": 1016.132,
+     "p99": 1185.021,
+     "max": 1185.02,
+     "lag_p99": 0.0
+    }
+   },
+   "all": {
+    "n": 57,
+    "tps": 1.1,
+    "p50": 885.896,
+    "p95": 1016.132,
+    "p99": 1185.021,
+    "max": 1185.02
+   },
+   "pgbench_latency_avg": 878.57,
+   "stderr": ""
+  }
+ },
+ "replica-job": {
+  "writes": {
+   "side_result": null,
+   "label": "e8-replica-job-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 40,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1602,
+     "tps": 40.0,
+     "mean": 4.458,
+     "p50": 4.15,
+     "p95": 8.437,
+     "p99": 10.332,
+     "max": 33.05,
+     "lag_p99": 0.57
+    },
+    "update": {
+     "n": 217,
+     "tps": 5.4,
+     "mean": 4.05,
+     "p50": 3.717,
+     "p95": 8.197,
+     "p99": 10.48,
+     "max": 57.72,
+     "lag_p99": 0.434
+    },
+    "delete": {
+     "n": 193,
+     "tps": 4.8,
+     "mean": 3.957,
+     "p50": 3.718,
+     "p95": 8.733,
+     "p99": 9.967,
+     "max": 17.96,
+     "lag_p99": 0.746
+    }
+   },
+   "all": {
+    "n": 2012,
+    "tps": 50.3,
+    "p50": 4.075,
+    "p95": 8.437,
+    "p99": 10.332,
+    "max": 57.72
+   },
+   "pgbench_latency_avg": 4.217,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e8-replica-job-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 40,
+   "port": 5434,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 37807,
+     "tps": 945.2,
+     "mean": 0.661,
+     "p50": 0.51,
+     "p95": 1.018,
+     "p99": 1.785,
+     "max": 84.73,
+     "lag_p99": 0.527
+    },
+    "list": {
+     "n": 1963,
+     "tps": 49.1,
+     "mean": 0.898,
+     "p50": 0.733,
+     "p95": 1.367,
+     "p99": 2.129,
+     "max": 50.95,
+     "lag_p99": 0.561
+    }
+   },
+   "all": {
+    "n": 39770,
+    "tps": 994.2,
+    "p50": 0.519,
+    "p95": 1.046,
+    "p99": 1.82,
+    "max": 84.73
+   },
+   "pgbench_latency_avg": 0.521,
+   "stderr": ""
+  },
+  "job": {
+   "side_result": null,
+   "label": "e8-replica-job-job",
+   "variant": "job",
+   "clients": 1,
+   "rate": null,
+   "duration": 50,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "job": {
+     "n": 68,
+     "tps": 1.4,
+     "mean": 736.753,
+     "p50": 721.022,
+     "p95": 848.954,
+     "p99": 922.957,
+     "max": 922.96,
+     "lag_p99": 0.0
+    }
+   },
+   "all": {
+    "n": 68,
+    "tps": 1.4,
+    "p50": 721.022,
+    "p95": 848.954,
+    "p99": 922.957,
+    "max": 922.96
+   },
+   "pgbench_latency_avg": 736.764,
+   "stderr": ""
+  }
+ }
+}

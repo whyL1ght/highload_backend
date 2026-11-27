@@ -1,0 +1,4 @@
+no-replica-idle  reads:  998.8 RPS p50=  0.568 p95=  0.972 p99=  1.749 | writes p99=  4.514 | background job runs=-
+replica-idle     reads:  999.6 RPS p50=  0.564 p95=  0.971 p99=  1.783 | writes p99=  4.565 | background job runs=-
+no-replica-job   reads:  994.2 RPS p50=  0.487 p95=  1.645 p99=  3.178 | writes p99=  7.383 | background job runs=57
+replica-job      reads:  994.2 RPS p50=  0.519 p95=  1.046 p99=  1.820 | writes p99= 10.332 | background job runs=68

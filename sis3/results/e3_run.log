@@ -1,0 +1,12 @@
+[e3-v0] clients=16 rate=1000 port=5433 C=False
+   get     n=253750 tps=  996.5 mean=   0.407 p50=   0.323 p95=   0.731 p99=   1.607 max=    31.25 lag99=0.336
+   ALL     n=253750 tps=  996.5 p50=0.323 p95=0.731 p99=1.607  (pgbench avg=None)
+   cleanup: {'rows': 401245, 'seconds': 254.64} expired before/after: 401208 0
+[e3-v2h] clients=16 rate=1000 port=5433 C=False
+   get     n=  8405 tps= 1010.8 mean=   0.967 p50=   0.662 p95=   2.599 p99=   4.996 max=    14.01 lag99=1.567
+   ALL     n=  8405 tps= 1010.8 p50=0.662 p95=2.599 p99=4.996  (pgbench avg=None)
+   cleanup: {'rows': 401247, 'seconds': 8.32} expired before/after: 401246 0
+[e3-v2r] clients=16 rate=1000 port=5433 C=False
+   get     n=  2728 tps=  990.0 mean=   2.542 p50=   1.494 p95=   5.772 p99=  27.376 max=    74.58 lag99=7.577
+   ALL     n=  2728 tps=  990.0 p50=1.494 p95=5.772 p99=27.376  (pgbench avg=None)
+   cleanup: {'rows': 601479, 'seconds': 2.76} expired before/after: 401248 0

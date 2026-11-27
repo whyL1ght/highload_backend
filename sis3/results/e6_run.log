@@ -1,0 +1,8 @@
+none  GET p50/p95/p99 = 0.082/0.122/0.176 ms  partitions=0
+none  delete expired=2000266 purged=2000304 purge=35.84s vacuum=1.81s total=37.65s size_after=412 MB left=999696
+week  GET p50/p95/p99 = 0.159/0.272/0.418 ms  partitions=4
+week  delete expired=1999579 purged=1999669 purge=70.29s vacuum=1.39s total=71.68s size_after=338 MB left=1000331
+week  drop   expired=1998692 purged=1998704 purge=9.45s vacuum=0.7s total=10.15s size_after=224 MB left=1001296
+day   GET p50/p95/p99 = 1.025/1.498/1.731 ms  partitions=28
+day   delete expired=2000170 purged=2000522 purge=285.67s vacuum=2.16s total=287.83s size_after=303 MB left=999478
+day   drop   expired=1999842 purged=1999853 purge=6.54s vacuum=0.97s total=7.51s size_after=159 MB left=1000147

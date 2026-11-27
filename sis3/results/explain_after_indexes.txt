@@ -1,0 +1,82 @@
+=== Q1 GET paste by id (hot path, ~95% of reads) ===
+                                    QUERY PLAN                                    
+----------------------------------------------------------------------------------
+ Index Scan using pastes_pkey on pastes (actual time=0.032..0.033 rows=1 loops=1)
+   Index Cond: ((id)::text = '3AJC5kr6'::text)
+   Buffers: shared hit=1 read=3 written=3
+   I/O Timings: shared read=0.006 write=0.006
+ Planning:
+   Buffers: shared hit=320 read=26 written=26
+   I/O Timings: shared read=0.145 write=0.052
+ Planning Time: 1.008 ms
+ Execution Time: 0.040 ms
+(9 rows)
+
+
+=== Q2 LIST my pastes (login only), median user ===
+                                              QUERY PLAN                                               
+-------------------------------------------------------------------------------------------------------
+ Limit (actual time=0.034..0.050 rows=20 loops=1)
+   Buffers: shared hit=17 read=1 written=1
+   I/O Timings: shared read=0.003 write=0.002
+   ->  Index Only Scan using pastes_user_live_idx on pastes (actual time=0.033..0.048 rows=20 loops=1)
+         Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+         Filter: ((expires_at IS NULL) OR (expires_at > now()))
+         Rows Removed by Filter: 2
+         Heap Fetches: 0
+         Buffers: shared hit=17 read=1 written=1
+         I/O Timings: shared read=0.003 write=0.002
+ Planning:
+   Buffers: shared hit=88 read=8 written=8
+   I/O Timings: shared read=0.018 write=0.019
+ Planning Time: 0.541 ms
+ Execution Time: 0.062 ms
+(15 rows)
+
+
+=== Q3 CLEANUP: find expired rows (oldest 1000, what the cleanup worker needs) ===
+                                            QUERY PLAN                                            
+--------------------------------------------------------------------------------------------------
+ Limit (actual time=0.032..3.906 rows=1000 loops=1)
+   Buffers: shared hit=926 read=79 written=79
+   I/O Timings: shared read=0.155 write=0.174
+   ->  Index Scan using pastes_expires_idx on pastes (actual time=0.031..3.810 rows=1000 loops=1)
+         Index Cond: (expires_at < now())
+         Buffers: shared hit=926 read=79 written=79
+         I/O Timings: shared read=0.155 write=0.174
+ Planning Time: 0.026 ms
+ Execution Time: 3.953 ms
+(9 rows)
+
+
+=== Q4 CREATE ===
+                         QUERY PLAN                         
+------------------------------------------------------------
+ Insert on pastes (actual time=0.138..0.138 rows=0 loops=1)
+   Buffers: shared hit=13 read=2 dirtied=4 written=4
+   I/O Timings: shared read=0.007 write=0.047
+   ->  Result (actual time=0.004..0.004 rows=1 loops=1)
+ Planning Time: 0.073 ms
+ Execution Time: 0.146 ms
+(6 rows)
+
+
+=== Q5 soft DELETE ===
+                                            QUERY PLAN                                             
+---------------------------------------------------------------------------------------------------
+ Update on pastes (actual time=0.094..0.094 rows=0 loops=1)
+   Buffers: shared hit=18 read=5 dirtied=4 written=5
+   I/O Timings: shared read=0.010 write=0.010
+   InitPlan 1 (returns $0)
+     ->  Index Scan using pastes_pkey on pastes pastes_1 (actual time=0.003..0.004 rows=1 loops=1)
+           Index Cond: ((id)::text = 'X7d2hpa1'::text)
+           Buffers: shared hit=4
+   ->  Index Scan using pastes_pkey on pastes (actual time=0.024..0.024 rows=1 loops=1)
+         Index Cond: ((id)::text = 'X7d2hpa1'::text)
+         Filter: (user_id = $0)
+         Buffers: shared hit=6 read=2 written=2
+         I/O Timings: shared read=0.005 write=0.004
+ Planning Time: 0.180 ms
+ Execution Time: 0.138 ms
+(14 rows)
+

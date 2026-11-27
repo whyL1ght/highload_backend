@@ -1,0 +1,36 @@
+[e2-v0-r] clients=32 rate=1000 port=5433 C=False
+   get     n=  1593 tps=   53.1 mean=37491.502 p50=41869.668 p95=56436.949 p99=64445.219 max= 64587.45 lag99=32218.667
+   list    n=   111 tps=    3.7 mean=37543.207 p50=37716.217 p95=62362.076 p99=68816.104 max= 69057.76 lag99=31723.272
+   ALL     n=  1704 tps=   56.8 p50=38677.369 p95=60510.976 p99=64474.135  (pgbench avg=13829.466)
+[e2-v0-w] clients=4 rate=50 port=5433 C=False
+   create  n=  1189 tps=   39.6 mean=  23.012 p50=  21.705 p95=  42.336 p99=  62.408 max=    74.95 lag99=10.777
+   update  n=   168 tps=    5.6 mean=  22.479 p50=  21.307 p95=  41.719 p99=  58.145 max=    83.06 lag99=10.353
+   delete  n=   161 tps=    5.4 mean=  20.209 p50=  18.224 p95=  38.516 p99=  54.206 max=    67.86 lag99=9.671
+   ALL     n=  1518 tps=   50.6 p50=21.412 p95=42.151 p99=62.263  (pgbench avg=21.111)
+[e2-v1-r] clients=32 rate=1000 port=5433 C=False
+   get     n= 37758 tps=  944.0 mean=   0.442 p50=   0.382 p95=   0.672 p99=   1.201 max=    34.93 lag99=0.277
+   list    n=  1992 tps=   49.8 mean=   0.649 p50=   0.588 p95=   0.955 p99=   1.532 max=    23.05 lag99=0.29
+   ALL     n= 39750 tps=  993.8 p50=0.388 p95=0.709 p99=1.24  (pgbench avg=0.365)
+[e2-v1-w] clients=4 rate=50 port=5433 C=False
+   create  n=  1622 tps=   40.5 mean=   1.565 p50=   1.020 p95=   1.973 p99=  13.327 max=    84.94 lag99=0.366
+   update  n=   183 tps=    4.6 mean=   1.171 p50=   0.879 p95=   1.912 p99=   7.868 max=    22.29 lag99=1.099
+   delete  n=   242 tps=    6.0 mean=   2.149 p50=   0.952 p95=   2.235 p99=  29.186 max=   142.11 lag99=0.287
+   ALL     n=  2047 tps=   51.2 p50=1.003 p95=1.975 p99=14.497  (pgbench avg=1.48)
+[e2-v2h-r] clients=32 rate=1000 port=5433 C=False
+   get     n= 37776 tps=  944.4 mean=   0.749 p50=   0.628 p95=   1.416 p99=   2.445 max=    26.83 lag99=0.596
+   list    n=  2031 tps=   50.8 mean=   1.618 p50=   1.407 p95=   2.670 p99=   5.349 max=    30.21 lag99=0.579
+   ALL     n= 39807 tps=  995.2 p50=0.643 p95=1.602 p99=2.7  (pgbench avg=0.738)
+[e2-v2h-w] clients=4 rate=50 port=5433 C=False
+   create  n=  1649 tps=   41.2 mean=   1.443 p50=   1.064 p95=   2.248 p99=   4.782 max=    78.89 lag99=0.648
+   update  n=   222 tps=    5.5 mean=   1.380 p50=   1.168 p95=   2.556 p99=   5.494 max=     9.36 lag99=1.086
+   delete  n=   173 tps=    4.3 mean=   1.898 p50=   1.232 p95=   2.850 p99=   8.106 max=    80.60 lag99=0.626
+   ALL     n=  2044 tps=   51.1 p50=1.088 p95=2.345 p99=5.346  (pgbench avg=1.364)
+[e2-v2r-r] clients=32 rate=1000 port=5433 C=False
+   get     n= 37605 tps=  940.1 mean=   1.585 p50=   1.191 p95=   3.315 p99=   5.723 max=    81.61 lag99=1.412
+   list    n=  2014 tps=   50.4 mean=   1.684 p50=   1.300 p95=   3.388 p99=   5.806 max=    28.84 lag99=1.22
+   ALL     n= 39619 tps=  990.5 p50=1.198 p95=3.319 p99=5.731  (pgbench avg=1.58)
+[e2-v2r-w] clients=4 rate=50 port=5433 C=False
+   create  n=  1561 tps=   39.0 mean=   3.602 p50=   1.293 p95=   4.694 p99=  12.610 max=   421.80 lag99=2.311
+   update  n=   182 tps=    4.5 mean=   5.789 p50=   2.201 p95=   5.667 p99= 235.399 max=   279.60 lag99=2.627
+   delete  n=   202 tps=    5.0 mean=   2.384 p50=   2.052 p95=   4.965 p99=   7.189 max=     8.42 lag99=1.569
+   ALL     n=  1945 tps=   48.6 p50=1.503 p95=4.863 p99=12.61  (pgbench avg=2.988)

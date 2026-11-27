@@ -1,0 +1,37 @@
+{
+ "side_result": {
+  "rows": 401200,
+  "seconds": 4.85
+ },
+ "label": "e3-v1",
+ "variant": "v1",
+ "clients": 16,
+ "rate": 1000,
+ "duration": 4.8493194580078125,
+ "port": 5433,
+ "connect_per_tx": false,
+ "scripts": {
+  "get": {
+   "n": 4963,
+   "tps": 1023.4,
+   "mean": 0.461,
+   "p50": 0.314,
+   "p95": 1.343,
+   "p99": 3.271,
+   "max": 7.97,
+   "lag_p99": 0.538
+  }
+ },
+ "all": {
+  "n": 4963,
+  "tps": 1023.4,
+  "p50": 0.314,
+  "p95": 1.343,
+  "p99": 3.271,
+  "max": 7.97
+ },
+ "pgbench_latency_avg": null,
+ "stderr": "",
+ "expired_before": 401198,
+ "expired_after": 0
+}

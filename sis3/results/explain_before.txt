@@ -1,0 +1,99 @@
+=== Q1 GET paste by id (hot path, ~95% of reads) ===
+                                    QUERY PLAN                                    
+----------------------------------------------------------------------------------
+ Index Scan using pastes_pkey on pastes (actual time=0.033..0.034 rows=1 loops=1)
+   Index Cond: ((id)::text = '3AJC5kr6'::text)
+   Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=290
+ Planning Time: 0.875 ms
+ Execution Time: 0.043 ms
+(7 rows)
+
+
+=== Q2 LIST my pastes (login only), median user ===
+                                                                             QUERY PLAN                                                                             
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual time=319.635..321.053 rows=20 loops=1)
+   Buffers: shared hit=92347 read=417
+   I/O Timings: shared read=1.598
+   ->  Gather Merge (actual time=319.633..321.048 rows=20 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         Buffers: shared hit=92347 read=417
+         I/O Timings: shared read=1.598
+         ->  Sort (actual time=313.737..313.740 rows=7 loops=3)
+               Sort Key: created_at DESC
+               Sort Method: quicksort  Memory: 25kB
+               Buffers: shared hit=92347 read=417
+               I/O Timings: shared read=1.598
+               Worker 0:  Sort Method: quicksort  Memory: 25kB
+               Worker 1:  Sort Method: quicksort  Memory: 25kB
+               ->  Parallel Seq Scan on pastes (actual time=47.633..313.655 rows=7 loops=3)
+                     Filter: ((deleted_at IS NULL) AND (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid) AND ((expires_at IS NULL) OR (expires_at > now())))
+                     Rows Removed by Filter: 3333327
+                     Buffers: shared hit=92273 read=417
+                     I/O Timings: shared read=1.598
+ Planning:
+   Buffers: shared hit=90
+ Planning Time: 0.522 ms
+ Execution Time: 321.079 ms
+(24 rows)
+
+
+=== Q3 CLEANUP: find expired rows (oldest 1000, what the cleanup worker needs) ===
+                                           QUERY PLAN                                           
+------------------------------------------------------------------------------------------------
+ Limit (actual time=301.861..305.013 rows=1000 loops=1)
+   Buffers: shared hit=92443 read=321
+   I/O Timings: shared read=0.729
+   ->  Gather Merge (actual time=301.859..304.953 rows=1000 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         Buffers: shared hit=92443 read=321
+         I/O Timings: shared read=0.729
+         ->  Sort (actual time=295.942..296.025 rows=813 loops=3)
+               Sort Key: expires_at
+               Sort Method: top-N heapsort  Memory: 167kB
+               Buffers: shared hit=92443 read=321
+               I/O Timings: shared read=0.729
+               Worker 0:  Sort Method: top-N heapsort  Memory: 168kB
+               Worker 1:  Sort Method: top-N heapsort  Memory: 169kB
+               ->  Parallel Seq Scan on pastes (actual time=0.011..264.797 rows=133679 loops=3)
+                     Filter: (expires_at < now())
+                     Rows Removed by Filter: 3199654
+                     Buffers: shared hit=92369 read=321
+                     I/O Timings: shared read=0.729
+ Planning Time: 0.101 ms
+ Execution Time: 305.093 ms
+(22 rows)
+
+
+=== Q4 CREATE ===
+                         QUERY PLAN                         
+------------------------------------------------------------
+ Insert on pastes (actual time=0.104..0.104 rows=0 loops=1)
+   Buffers: shared hit=8
+   ->  Result (actual time=0.003..0.004 rows=1 loops=1)
+ Planning Time: 0.106 ms
+ Execution Time: 0.112 ms
+(5 rows)
+
+
+=== Q5 soft DELETE ===
+                                            QUERY PLAN                                             
+---------------------------------------------------------------------------------------------------
+ Update on pastes (actual time=0.055..0.055 rows=0 loops=1)
+   Buffers: shared hit=20
+   InitPlan 1 (returns $0)
+     ->  Index Scan using pastes_pkey on pastes pastes_1 (actual time=0.002..0.004 rows=1 loops=1)
+           Index Cond: ((id)::text = 'X7d2hpa1'::text)
+           Buffers: shared hit=6
+   ->  Index Scan using pastes_pkey on pastes (actual time=0.025..0.026 rows=1 loops=1)
+         Index Cond: ((id)::text = 'X7d2hpa1'::text)
+         Filter: (user_id = $0)
+         Buffers: shared hit=12
+ Planning Time: 0.237 ms
+ Execution Time: 0.094 ms
+(12 rows)
+

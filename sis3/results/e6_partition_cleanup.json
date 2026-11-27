@@ -1,0 +1,72 @@
+{
+ "get_none": {
+  "n": 162719,
+  "tps": 10847.9,
+  "mean": 0.09,
+  "p50": 0.082,
+  "p95": 0.122,
+  "p99": 0.176,
+  "max": 5.48,
+  "lag_p99": 0.0
+ },
+ "purge_none_delete": {
+  "expired": 2000266,
+  "rows": 2000304,
+  "purge_s": 35.84,
+  "vacuum_s": 1.81,
+  "size_after": "412 MB",
+  "rows_left": 999696
+ },
+ "get_week": {
+  "n": 82364,
+  "tps": 5490.9,
+  "mean": 0.18,
+  "p50": 0.159,
+  "p95": 0.272,
+  "p99": 0.418,
+  "max": 6.34,
+  "lag_p99": 0.0
+ },
+ "purge_week_delete": {
+  "expired": 1999579,
+  "rows": 1999669,
+  "purge_s": 70.29,
+  "vacuum_s": 1.39,
+  "size_after": "338 MB",
+  "rows_left": 1000331
+ },
+ "purge_week_drop": {
+  "expired": 1998692,
+  "rows": 1998704,
+  "purge_s": 9.45,
+  "vacuum_s": 0.7,
+  "size_after": "224 MB",
+  "rows_left": 1001296
+ },
+ "get_day": {
+  "n": 13507,
+  "tps": 900.5,
+  "mean": 1.102,
+  "p50": 1.025,
+  "p95": 1.498,
+  "p99": 1.731,
+  "max": 22.04,
+  "lag_p99": 0.0
+ },
+ "purge_day_delete": {
+  "expired": 2000170,
+  "rows": 2000522,
+  "purge_s": 285.67,
+  "vacuum_s": 2.16,
+  "size_after": "303 MB",
+  "rows_left": 999478
+ },
+ "purge_day_drop": {
+  "expired": 1999842,
+  "rows": 1999853,
+  "purge_s": 6.54,
+  "vacuum_s": 0.97,
+  "size_after": "159 MB",
+  "rows_left": 1000147
+ }
+}

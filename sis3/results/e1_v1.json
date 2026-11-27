@@ -1,0 +1,126 @@
+{
+ "get": {
+  "label": "e1-v1-get",
+  "variant": "v1",
+  "clients": 1,
+  "rate": null,
+  "duration": 15,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "get": {
+    "n": 190194,
+    "tps": 12679.6,
+    "mean": 0.078,
+    "p50": 0.072,
+    "p95": 0.107,
+    "p99": 0.158,
+    "max": 5.73,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 190194,
+   "tps": 12679.6,
+   "p50": 0.072,
+   "p95": 0.107,
+   "p99": 0.158,
+   "max": 5.73
+  },
+  "pgbench_latency_avg": 0.08,
+  "stderr": ""
+ },
+ "list": {
+  "label": "e1-v1-list",
+  "variant": "v1",
+  "clients": 1,
+  "rate": null,
+  "duration": 15,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "list": {
+    "n": 142020,
+    "tps": 9468.0,
+    "mean": 0.104,
+    "p50": 0.096,
+    "p95": 0.14,
+    "p99": 0.275,
+    "max": 3.9,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 142020,
+   "tps": 9468.0,
+   "p50": 0.096,
+   "p95": 0.14,
+   "p99": 0.275,
+   "max": 3.9
+  },
+  "pgbench_latency_avg": 0.107,
+  "stderr": ""
+ },
+ "create": {
+  "label": "e1-v1-create",
+  "variant": "v1",
+  "clients": 1,
+  "rate": null,
+  "duration": 15,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "create": {
+    "n": 56485,
+    "tps": 3765.7,
+    "mean": 0.264,
+    "p50": 0.244,
+    "p95": 0.417,
+    "p99": 0.634,
+    "max": 8.61,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 56485,
+   "tps": 3765.7,
+   "p50": 0.244,
+   "p95": 0.417,
+   "p99": 0.634,
+   "max": 8.61
+  },
+  "pgbench_latency_avg": 0.262,
+  "stderr": ""
+ },
+ "update": {
+  "label": "e1-v1-update",
+  "variant": "v1",
+  "clients": 1,
+  "rate": null,
+  "duration": 15,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "update": {
+    "n": 61959,
+    "tps": 4130.6,
+    "mean": 0.24,
+    "p50": 0.217,
+    "p95": 0.385,
+    "p99": 0.586,
+    "max": 21.43,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 61959,
+   "tps": 4130.6,
+   "p50": 0.217,
+   "p95": 0.385,
+   "p99": 0.586,
+   "max": 21.43
+  },
+  "pgbench_latency_avg": 0.243,
+  "stderr": ""
+ }
+}

@@ -1,0 +1,242 @@
+=== Q1 GET paste by id (hot path, ~95% of reads) ===
+                                           QUERY PLAN                                            
+-------------------------------------------------------------------------------------------------
+ Index Scan using pastes_p11_pkey on pastes_p11 pastes (actual time=0.184..0.185 rows=1 loops=1)
+   Index Cond: ((id)::text = '3AJC5kr6'::text)
+   Buffers: shared read=4
+   I/O Timings: shared read=0.167
+ Planning:
+   Buffers: shared hit=431 read=61 dirtied=2
+   I/O Timings: shared read=1.309
+ Planning Time: 2.881 ms
+ Execution Time: 0.200 ms
+(9 rows)
+
+
+=== Q2 LIST my pastes (login only), median user ===
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual time=2.342..2.359 rows=20 loops=1)
+   Buffers: shared read=63
+   I/O Timings: shared read=2.012
+   ->  Merge Append (actual time=2.340..2.355 rows=20 loops=1)
+         Sort Key: pastes.created_at DESC
+         Buffers: shared read=63
+         I/O Timings: shared read=2.012
+         ->  Index Only Scan using pastes_p0_user_id_created_at_id_expires_at_idx on pastes_p0 pastes_1 (actual time=0.377..0.378 rows=2 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.345
+         ->  Index Only Scan using pastes_p1_user_id_created_at_id_expires_at_idx on pastes_p1 pastes_2 (actual time=0.279..0.280 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.258
+         ->  Index Only Scan using pastes_p2_user_id_created_at_id_expires_at_idx on pastes_p2 pastes_3 (actual time=0.227..0.228 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.207
+         ->  Index Only Scan using pastes_p3_user_id_created_at_id_expires_at_idx on pastes_p3 pastes_4 (actual time=0.211..0.212 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.190
+         ->  Index Only Scan using pastes_p4_user_id_created_at_id_expires_at_idx on pastes_p4 pastes_5 (actual time=0.161..0.161 rows=0 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Rows Removed by Filter: 1
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.140
+         ->  Index Only Scan using pastes_p5_user_id_created_at_id_expires_at_idx on pastes_p5 pastes_6 (actual time=0.138..0.138 rows=0 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=3
+               I/O Timings: shared read=0.127
+         ->  Index Only Scan using pastes_p6_user_id_created_at_id_expires_at_idx on pastes_p6 pastes_7 (actual time=0.081..0.082 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.059
+         ->  Index Only Scan using pastes_p7_user_id_created_at_id_expires_at_idx on pastes_p7 pastes_8 (actual time=0.078..0.080 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.060
+         ->  Index Only Scan using pastes_p8_user_id_created_at_id_expires_at_idx on pastes_p8 pastes_9 (actual time=0.079..0.080 rows=2 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.060
+         ->  Index Only Scan using pastes_p9_user_id_created_at_id_expires_at_idx on pastes_p9 pastes_10 (actual time=0.202..0.202 rows=2 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.181
+         ->  Index Only Scan using pastes_p10_user_id_created_at_id_expires_at_idx on pastes_p10 pastes_11 (actual time=0.081..0.081 rows=2 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.059
+         ->  Index Only Scan using pastes_p11_user_id_created_at_id_expires_at_idx on pastes_p11 pastes_12 (actual time=0.076..0.076 rows=3 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Rows Removed by Filter: 1
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.059
+         ->  Index Only Scan using pastes_p12_user_id_created_at_id_expires_at_idx on pastes_p12 pastes_13 (actual time=0.108..0.109 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.089
+         ->  Index Only Scan using pastes_p13_user_id_created_at_id_expires_at_idx on pastes_p13 pastes_14 (actual time=0.077..0.077 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.059
+         ->  Index Only Scan using pastes_p14_user_id_created_at_id_expires_at_idx on pastes_p14 pastes_15 (actual time=0.081..0.081 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.061
+         ->  Index Only Scan using pastes_p15_user_id_created_at_id_expires_at_idx on pastes_p15 pastes_16 (actual time=0.077..0.077 rows=1 loops=1)
+               Index Cond: (user_id = '8a5e7852-8123-3e27-3879-b0e3ea43fd05'::uuid)
+               Filter: ((expires_at IS NULL) OR (expires_at > now()))
+               Heap Fetches: 0
+               Buffers: shared read=4
+               I/O Timings: shared read=0.057
+ Planning:
+   Buffers: shared hit=1309 read=89 dirtied=18
+   I/O Timings: shared read=1.514
+ Planning Time: 4.745 ms
+ Execution Time: 2.500 ms
+(110 rows)
+
+
+=== Q3 CLEANUP: find expired rows (oldest 1000, what the cleanup worker needs) ===
+                                                        QUERY PLAN                                                         
+---------------------------------------------------------------------------------------------------------------------------
+ Limit (actual time=0.574..8.410 rows=1000 loops=1)
+   Buffers: shared hit=7 read=1056
+   I/O Timings: shared read=6.033
+   ->  Merge Append (actual time=0.573..8.279 rows=1000 loops=1)
+         Sort Key: pastes.expires_at
+         Buffers: shared hit=7 read=1056
+         I/O Timings: shared read=6.033
+         ->  Index Scan using pastes_p0_expires_at_idx on pastes_p0 pastes_1 (actual time=0.048..0.578 rows=69 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=72
+               I/O Timings: shared read=0.439
+         ->  Index Scan using pastes_p1_expires_at_idx on pastes_p1 pastes_2 (actual time=0.032..0.464 rows=71 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=2 read=72
+               I/O Timings: shared read=0.314
+         ->  Index Scan using pastes_p2_expires_at_idx on pastes_p2 pastes_3 (actual time=0.031..0.473 rows=70 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=73
+               I/O Timings: shared read=0.349
+         ->  Index Scan using pastes_p3_expires_at_idx on pastes_p3 pastes_4 (actual time=0.031..0.623 rows=57 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=60
+               I/O Timings: shared read=0.510
+         ->  Index Scan using pastes_p4_expires_at_idx on pastes_p4 pastes_5 (actual time=0.033..0.657 rows=74 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=77
+               I/O Timings: shared read=0.516
+         ->  Index Scan using pastes_p5_expires_at_idx on pastes_p5 pastes_6 (actual time=0.030..0.719 rows=52 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=55
+               I/O Timings: shared read=0.617
+         ->  Index Scan using pastes_p6_expires_at_idx on pastes_p6 pastes_7 (actual time=0.030..0.273 rows=42 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=1 read=44
+               I/O Timings: shared read=0.192
+         ->  Index Scan using pastes_p7_expires_at_idx on pastes_p7 pastes_8 (actual time=0.030..0.399 rows=62 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=1 read=64
+               I/O Timings: shared read=0.280
+         ->  Index Scan using pastes_p8_expires_at_idx on pastes_p8 pastes_9 (actual time=0.038..0.728 rows=70 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=1 read=72
+               I/O Timings: shared read=0.554
+         ->  Index Scan using pastes_p9_expires_at_idx on pastes_p9 pastes_10 (actual time=0.031..0.593 rows=58 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=61
+               I/O Timings: shared read=0.478
+         ->  Index Scan using pastes_p10_expires_at_idx on pastes_p10 pastes_11 (actual time=0.065..0.487 rows=69 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=1 read=71
+               I/O Timings: shared read=0.329
+         ->  Index Scan using pastes_p11_expires_at_idx on pastes_p11 pastes_12 (actual time=0.038..0.428 rows=66 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=69
+               I/O Timings: shared read=0.305
+         ->  Index Scan using pastes_p12_expires_at_idx on pastes_p12 pastes_13 (actual time=0.036..0.334 rows=51 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=54
+               I/O Timings: shared read=0.234
+         ->  Index Scan using pastes_p13_expires_at_idx on pastes_p13 pastes_14 (actual time=0.031..0.430 rows=70 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared hit=1 read=72
+               I/O Timings: shared read=0.310
+         ->  Index Scan using pastes_p14_expires_at_idx on pastes_p14 pastes_15 (actual time=0.032..0.408 rows=64 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=67
+               I/O Timings: shared read=0.291
+         ->  Index Scan using pastes_p15_expires_at_idx on pastes_p15 pastes_16 (actual time=0.032..0.439 rows=70 loops=1)
+               Index Cond: (expires_at < now())
+               Buffers: shared read=73
+               I/O Timings: shared read=0.315
+ Planning Time: 0.373 ms
+ Execution Time: 8.589 ms
+(73 rows)
+
+
+=== Q4 CREATE ===
+                         QUERY PLAN                         
+------------------------------------------------------------
+ Insert on pastes (actual time=0.422..0.422 rows=0 loops=1)
+   Buffers: shared hit=6 read=8 dirtied=5
+   I/O Timings: shared read=0.296
+   ->  Result (actual time=0.006..0.006 rows=1 loops=1)
+ Planning Time: 0.115 ms
+ Execution Time: 0.470 ms
+(6 rows)
+
+
+=== Q5 soft DELETE ===
+                                                QUERY PLAN                                                 
+-----------------------------------------------------------------------------------------------------------
+ Update on pastes (actual time=0.882..0.883 rows=0 loops=1)
+   Update on pastes_p10 pastes_1
+   Buffers: shared hit=17 read=13 dirtied=6
+   I/O Timings: shared read=0.616
+   InitPlan 1 (returns $0)
+     ->  Index Scan using pastes_p10_pkey on pastes_p10 pastes_2 (actual time=0.007..0.008 rows=1 loops=1)
+           Index Cond: ((id)::text = 'X7d2hpa1'::text)
+           Buffers: shared hit=4
+   ->  Index Scan using pastes_p10_pkey on pastes_p10 pastes_1 (actual time=0.303..0.304 rows=1 loops=1)
+         Index Cond: ((id)::text = 'X7d2hpa1'::text)
+         Filter: (user_id = $0)
+         Buffers: shared hit=4 read=4
+         I/O Timings: shared read=0.246
+ Planning Time: 0.387 ms
+ Execution Time: 179.904 ms
+(15 rows)
+

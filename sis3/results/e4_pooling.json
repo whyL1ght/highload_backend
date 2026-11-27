@@ -1,0 +1,482 @@
+{
+ "p1-conn-per-request-direct": {
+  "writes": {
+   "side_result": null,
+   "label": "e4-p1-conn-per-request-direct-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 30,
+   "port": 5433,
+   "connect_per_tx": true,
+   "scripts": {
+    "create": {
+     "n": 1208,
+     "tps": 40.3,
+     "mean": 68.756,
+     "p50": 57.951,
+     "p95": 154.992,
+     "p99": 197.91,
+     "max": 271.73,
+     "lag_p99": 84.171
+    },
+    "update": {
+     "n": 165,
+     "tps": 5.5,
+     "mean": 72.973,
+     "p50": 62.173,
+     "p95": 154.316,
+     "p99": 232.114,
+     "max": 268.23,
+     "lag_p99": 88.881
+    },
+    "delete": {
+     "n": 165,
+     "tps": 5.5,
+     "mean": 72.666,
+     "p50": 63.559,
+     "p95": 167.47,
+     "p99": 218.24,
+     "max": 220.91,
+     "lag_p99": 94.225
+    }
+   },
+   "all": {
+    "n": 1538,
+    "tps": 51.3,
+    "p50": 58.336,
+    "p95": 155.734,
+    "p99": 201.499,
+    "max": 271.73
+   },
+   "pgbench_latency_avg": 44.107,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e4-p1-conn-per-request-direct-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 30,
+   "port": 5433,
+   "connect_per_tx": true,
+   "scripts": {
+    "get": {
+     "n": 4659,
+     "tps": 155.3,
+     "mean": 32965.738,
+     "p50": 32347.842,
+     "p95": 56336.117,
+     "p99": 58400.917,
+     "max": 58941.9,
+     "lag_p99": 29143.337
+    },
+    "list": {
+     "n": 246,
+     "tps": 8.2,
+     "mean": 32410.583,
+     "p50": 31871.716,
+     "p95": 55182.664,
+     "p99": 58089.133,
+     "max": 58424.76,
+     "lag_p99": 28924.958
+    }
+   },
+   "all": {
+    "n": 4905,
+    "tps": 163.5,
+    "p50": 32345.91,
+    "p95": 56240.484,
+    "p99": 58383.796,
+    "max": 58941.9
+   },
+   "pgbench_latency_avg": 14514.474,
+   "stderr": ""
+  }
+ },
+ "p2-200-persistent-direct": {
+  "writes": {
+   "side_result": null,
+   "label": "e4-p2-200-persistent-direct-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 30,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1187,
+     "tps": 39.6,
+     "mean": 2.028,
+     "p50": 1.106,
+     "p95": 2.152,
+     "p99": 23.376,
+     "max": 171.21,
+     "lag_p99": 1.262
+    },
+    "update": {
+     "n": 136,
+     "tps": 4.5,
+     "mean": 1.025,
+     "p50": 0.936,
+     "p95": 1.759,
+     "p99": 3.021,
+     "max": 4.02,
+     "lag_p99": 0.473
+    },
+    "delete": {
+     "n": 131,
+     "tps": 4.4,
+     "mean": 1.15,
+     "p50": 0.997,
+     "p95": 1.837,
+     "p99": 5.534,
+     "max": 6.37,
+     "lag_p99": 0.842
+    }
+   },
+   "all": {
+    "n": 1454,
+    "tps": 48.5,
+    "p50": 1.085,
+    "p95": 2.075,
+    "p99": 17.362,
+    "max": 171.21
+   },
+   "pgbench_latency_avg": 1.605,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e4-p2-200-persistent-direct-r",
+   "variant": "v1",
+   "clients": 200,
+   "rate": 1000,
+   "duration": 30,
+   "port": 5433,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 27655,
+     "tps": 921.8,
+     "mean": 0.758,
+     "p50": 0.419,
+     "p95": 0.796,
+     "p99": 2.68,
+     "max": 140.57,
+     "lag_p99": 0.584
+    },
+    "list": {
+     "n": 1445,
+     "tps": 48.2,
+     "mean": 1.47,
+     "p50": 0.776,
+     "p95": 1.823,
+     "p99": 5.566,
+     "max": 133.87,
+     "lag_p99": 1.401
+    }
+   },
+   "all": {
+    "n": 29100,
+    "tps": 970.0,
+    "p50": 0.425,
+    "p95": 0.897,
+    "p99": 2.866,
+    "max": 140.57
+   },
+   "pgbench_latency_avg": 0.648,
+   "stderr": ""
+  }
+ },
+ "p3-pgbouncer-200-clients": {
+  "writes": {
+   "side_result": null,
+   "label": "e4-p3-pgbouncer-200-clients-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 30,
+   "port": 6432,
+   "connect_per_tx": false,
+   "scripts": {
+    "create": {
+     "n": 1138,
+     "tps": 37.9,
+     "mean": 1.241,
+     "p50": 1.094,
+     "p95": 1.958,
+     "p99": 4.244,
+     "max": 35.18,
+     "lag_p99": 0.281
+    },
+    "update": {
+     "n": 150,
+     "tps": 5.0,
+     "mean": 1.097,
+     "p50": 1.002,
+     "p95": 1.869,
+     "p99": 3.748,
+     "max": 7.96,
+     "lag_p99": 0.477
+    },
+    "delete": {
+     "n": 160,
+     "tps": 5.3,
+     "mean": 1.273,
+     "p50": 1.074,
+     "p95": 2.115,
+     "p99": 3.492,
+     "max": 24.64,
+     "lag_p99": 0.874
+    }
+   },
+   "all": {
+    "n": 1448,
+    "tps": 48.3,
+    "p50": 1.076,
+    "p95": 1.942,
+    "p99": 3.748,
+    "max": 35.18
+   },
+   "pgbench_latency_avg": 1.416,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e4-p3-pgbouncer-200-clients-r",
+   "variant": "v1",
+   "clients": 200,
+   "rate": 1000,
+   "duration": 30,
+   "port": 6432,
+   "connect_per_tx": false,
+   "scripts": {
+    "get": {
+     "n": 27298,
+     "tps": 909.9,
+     "mean": 0.485,
+     "p50": 0.413,
+     "p95": 0.825,
+     "p99": 1.573,
+     "max": 14.85,
+     "lag_p99": 0.317
+    },
+    "list": {
+     "n": 1401,
+     "tps": 46.7,
+     "mean": 0.719,
+     "p50": 0.636,
+     "p95": 1.155,
+     "p99": 2.159,
+     "max": 5.9,
+     "lag_p99": 0.408
+    }
+   },
+   "all": {
+    "n": 28699,
+    "tps": 956.6,
+    "p50": 0.421,
+    "p95": 0.854,
+    "p99": 1.617,
+    "max": 14.85
+   },
+   "pgbench_latency_avg": 0.399,
+   "stderr": ""
+  }
+ },
+ "p4-pgbouncer-conn-per-req": {
+  "writes": {
+   "side_result": null,
+   "label": "e4-p4-pgbouncer-conn-per-req-w",
+   "variant": "v1",
+   "clients": 4,
+   "rate": 50,
+   "duration": 30,
+   "port": 6432,
+   "connect_per_tx": true,
+   "scripts": {
+    "create": {
+     "n": 1191,
+     "tps": 39.7,
+     "mean": 108.963,
+     "p50": 88.673,
+     "p95": 265.599,
+     "p99": 356.937,
+     "max": 408.15,
+     "lag_p99": 155.055
+    },
+    "update": {
+     "n": 146,
+     "tps": 4.9,
+     "mean": 102.364,
+     "p50": 78.477,
+     "p95": 249.287,
+     "p99": 336.604,
+     "max": 353.48,
+     "lag_p99": 155.667
+    },
+    "delete": {
+     "n": 165,
+     "tps": 5.5,
+     "mean": 106.619,
+     "p50": 83.584,
+     "p95": 245.206,
+     "p99": 380.936,
+     "max": 398.18,
+     "lag_p99": 166.469
+    }
+   },
+   "all": {
+    "n": 1502,
+    "tps": 50.1,
+    "p50": 86.832,
+    "p95": 260.617,
+    "p99": 355.985,
+    "max": 408.15
+   },
+   "pgbench_latency_avg": 70.109,
+   "stderr": ""
+  },
+  "reads": {
+   "side_result": null,
+   "label": "e4-p4-pgbouncer-conn-per-req-r",
+   "variant": "v1",
+   "clients": 32,
+   "rate": 1000,
+   "duration": 30,
+   "port": 6432,
+   "connect_per_tx": true,
+   "scripts": {
+    "get": {
+     "n": 4136,
+     "tps": 137.9,
+     "mean": 34009.138,
+     "p50": 34105.456,
+     "p95": 56866.592,
+     "p99": 59169.412,
+     "max": 60043.04,
+     "lag_p99": 29538.874
+    },
+    "list": {
+     "n": 226,
+     "tps": 7.5,
+     "mean": 31860.656,
+     "p50": 31231.991,
+     "p95": 55497.447,
+     "p99": 58157.619,
+     "max": 59535.29,
+     "lag_p99": 29077.119
+    }
+   },
+   "all": {
+    "n": 4362,
+    "tps": 145.4,
+    "p50": 34050.405,
+    "p95": 56799.808,
+    "p99": 59169.412,
+    "max": 60043.04
+   },
+   "pgbench_latency_avg": 14761.384,
+   "stderr": ""
+  }
+ },
+ "sat-direct-200": {
+  "side_result": null,
+  "label": "e4-sat-direct-200",
+  "variant": "v1",
+  "clients": 200,
+  "rate": null,
+  "duration": 30,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "get": {
+    "n": 714528,
+    "tps": 23817.6,
+    "mean": 6.333,
+    "p50": 5.969,
+    "p95": 12.747,
+    "p99": 18.549,
+    "max": 326.87,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 714528,
+   "tps": 23817.6,
+   "p50": 5.969,
+   "p95": 12.747,
+   "p99": 18.549,
+   "max": 326.87
+  },
+  "pgbench_latency_avg": 8.199,
+  "stderr": ""
+ },
+ "sat-direct-16": {
+  "side_result": null,
+  "label": "e4-sat-direct-16",
+  "variant": "v1",
+  "clients": 16,
+  "rate": null,
+  "duration": 30,
+  "port": 5433,
+  "connect_per_tx": false,
+  "scripts": {
+   "get": {
+    "n": 1036517,
+    "tps": 34550.6,
+    "mean": 0.402,
+    "p50": 0.397,
+    "p95": 0.69,
+    "p99": 1.006,
+    "max": 18.34,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 1036517,
+   "tps": 34550.6,
+   "p50": 0.397,
+   "p95": 0.69,
+   "p99": 1.006,
+   "max": 18.34
+  },
+  "pgbench_latency_avg": 0.454,
+  "stderr": ""
+ },
+ "sat-pgbouncer-200": {
+  "side_result": null,
+  "label": "e4-sat-pgbouncer-200",
+  "variant": "v1",
+  "clients": 200,
+  "rate": null,
+  "duration": 30,
+  "port": 6432,
+  "connect_per_tx": false,
+  "scripts": {
+   "get": {
+    "n": 718516,
+    "tps": 23950.5,
+    "mean": 8.028,
+    "p50": 7.841,
+    "p95": 10.333,
+    "p99": 12.544,
+    "max": 42.17,
+    "lag_p99": 0.0
+   }
+  },
+  "all": {
+   "n": 718516,
+   "tps": 23950.5,
+   "p50": 7.841,
+   "p95": 10.333,
+   "p99": 12.544,
+   "max": 42.17
+  },
+  "pgbench_latency_avg": 8.097,
+  "stderr": ""
+ }
+}
