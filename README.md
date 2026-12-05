@@ -1,8 +1,13 @@
 # Pastebin: Scale-out and Resilience (SIS #4)
 
-This repo extends the **Paste service** from SIS #1-#3 with caching (Redis), asynchronous processing (Kafka),
-resilience patterns, a Kubernetes deployment with horizontal pod autoscaling (HPA), and a load test with
-a bottleneck analysis.
+This repo builds on the **Paste service** idea from SIS #1-#3 and adds caching (Redis), asynchronous
+processing (Kafka), resilience patterns, a Kubernetes deployment with horizontal pod autoscaling (HPA),
+and a load test with a bottleneck analysis.
+
+**Simplified on purpose.** The service is a small REST rewrite (Flask), not the gRPC/Django code of SIS #2:
+it has create, get, soft delete and a view counter, but no update, "my pastes", `user_id`/ownership or
+idempotency keys. The database is plain PostgreSQL with one table and no SIS #3 tuning (no indexes beyond the
+primary key, partitions, PgBouncer or replica), and the text is stored in the table, not in S3.
 
 Language: Python (Flask + gunicorn). Storage: PostgreSQL. Cache: Redis. Queue: Kafka (KRaft).
 Cluster: Kubernetes (kind). Load generator: k6.
@@ -118,36 +123,45 @@ api pod: request 200m CPU, limit 500m; gunicorn 2 workers x 8 threads. HPA: 50% 
 Scenario `loadtest/k6.js`: 95% GET on 100 hot pastes, 5% POST (1 KB), ramp 20 -> 100 -> 300 VUs, 3 min.
 Target (SIS #1): p95 < 150 ms, errors < 1%. Each scenario was run **twice** on the final code.
 
-### Two measurements (2 runs each)
+### Three measurements
 
-| | A. Baseline (run 1 / run 2) | B. Improved (run 1 / run 2) |
-|---|---|---|
-| Setup | Redis scaled to 0, HPA deleted, 1 api pod | Redis on, HPA on (1-5 pods) |
-| Requests/s (avg) | 210 / 215 | 1562 / 1736 |
-| Total requests | 37 853 / 38 782 | 281 390 / 312 713 |
-| p50, ms | 396 / 388 | 63 / 65 |
-| p95, ms | **1307 / 1311** | **200 / 195** |
-| p99, ms | 1505 / 1702 | 301 / 296 |
-| Error rate | 0.27% / 0.24% | 0% / 0% |
-| Pods at the end | 1 | 5 (max) |
-| Peak CPU, api pod | 502m (limit 500m) | ~503m each (limit) |
-| Peak CPU, Postgres | 526m | 642m |
-| Cache hit ratio | n/a (Redis off) | ~99.8% |
-| Kafka events dropped | n/a | 0 |
-| p95 < 150 ms | no | **no** (about 200 ms) |
-| errors < 1% | yes | yes |
+A and B differ in two things at once (cache and HPA), so a third measurement C isolates them.
+A and B were run twice, C once.
 
-Results are repeatable (A: p95 1.31 s twice, B: 195-200 ms twice). B gives **about 7-8x throughput and
-6.5x better p95** than A. The 150 ms target is still missed in B. (An earlier A run before fixing the
-liveness probe gave 120 req/s: it is discarded, the pod had been restarted by the probe during the test.)
-Raw data: `results/*.json` (k6 summaries), `results/*_top.log` (`kubectl top` / HPA every 5 s).
+| | A. No cache, 1 pod (run 1 / run 2) | C. Redis only, 1 pod | B. Redis + HPA (run 1 / run 2) |
+|---|---|---|---|
+| Setup | Redis scaled to 0, HPA deleted | Redis on, HPA deleted | Redis on, HPA on (1-5 pods) |
+| Requests/s (avg) | 210 / 215 | 575 | 1562 / 1736 |
+| Total requests | 37 853 / 38 782 | 103 566 | 281 390 / 312 713 |
+| p50, ms | 396 / 388 | 138 | 63 / 65 |
+| p95, ms | **1307 / 1311** | **587** | **200 / 195** |
+| p99, ms | 1505 / 1702 | 691 | 301 / 296 |
+| Error rate | 0.27% / 0.24% | 0% | 0% / 0% |
+| Pods at the end | 1 | 1 | 5 (max) |
+| Peak CPU, api pod | 502m (limit 500m) | 501m (limit) | ~503m each (limit) |
+| Peak CPU, Postgres | 526m | 125m | 642m |
+| Cache hit ratio | n/a (Redis off) | 99.5% | ~99.8% |
+| p95 < 150 ms | no | no | **no** (about 200 ms) |
+| errors < 1% | yes | yes | yes |
+
+What each change gave (rounded):
+- **Cache (A -> C):** 2.7x throughput (213 -> 575 req/s), p95 2.2x lower (1.31 s -> 0.59 s), errors gone,
+  Postgres CPU 526m -> 125m. The single pod is still on its CPU limit, so this is its ceiling.
+- **HPA (C -> B):** another 2.9x throughput (575 -> about 1650 req/s) and p95 3x lower (0.59 s -> about 0.2 s).
+- Both matter and they multiply (A -> B is about 7.7x throughput, 6.5x p95). Neither alone reaches the target.
+- Caveats: C is a single run; B used 5 pods, so part of its gain is just 5x the CPU.
+
+(An earlier A run before fixing the liveness probe gave 120 req/s: it is discarded, the pod had been
+restarted by the probe during the test.) Raw data: `results/*.json` (k6 summaries), `results/*_top.log`
+(`kubectl top` / HPA every 5 s).
 
 ### Bottleneck analysis
 
 1. **A: the single api pod is on its CPU limit, and every GET goes to Postgres.** The pod sits at 502m of
    500m the whole ramp, Postgres at 526m. Requests queue in the pod, so latency is high from the start and
-   errors (about 0.25%) are DB statement timeouts / pool exhaustion (pool of 10 per pod). The cache removes
-   the DB from the read path; the HPA multiplies the api CPU.
+   errors (about 0.25%) are DB statement timeouts / pool exhaustion (pool of 10 per pod). Run C
+   shows the cache removes the DB from the read path (Postgres 526m -> 125m) but one pod is still at its CPU
+   limit; the HPA then multiplies the api CPU.
 2. **B: the bottleneck moved to the api CPU at `maxReplicas: 5`.** Latency per 15 s window (run 1):
 
    | time, s | 0 | 15 | 30 | 45 | 60 | 75 | 90 | 105 | 120 | 135 | 150 | 165 |
@@ -188,14 +202,22 @@ Raw data: `results/*.json` (k6 summaries), `results/*_top.log` (`kubectl top` / 
 
 ## Limits
 
+- **A and B changed two things at once;** C separates them, but C is one run and B has 5x the pods.
+- **Closed load model.** k6 `ramping-vus` keeps a fixed number of users: if the server slows down the users wait
+  and fewer requests arrive, so latency under overload looks better than with a fixed request rate
+  (`constant-arrival-rate`), which was not tested.
+- **Only 100 distinct pastes** are read, so the cache hit ratio (99.5-99.8%) is higher than with a realistic,
+  long-tail key distribution. The gain from the cache is overstated for real traffic.
+- **The view counter is inexact in both directions.** Events are lost when Kafka is down or the queue is full,
+  and duplicated when the consumer crashes after the DB write but before the offset commit (at-least-once).
 - One-node kind cluster, k6 on the same machine, 2 runs per scenario: good for the A/B comparison and for
   finding the bottleneck, not for absolute capacity numbers.
 - The Kafka broker and the consumer are single replicas; Postgres has no persistent volume.
-- The view counter is approximate when Kafka is down or the event queue is full.
 
 ## Conclusion
 
-Redis cache-aside gave the biggest gain (the DB leaves the read path); the CPU-based HPA turned it into about
-7-8x throughput (about 213 -> about 1650 req/s) and 6.5x lower p95 (1.31 s -> about 0.2 s). The 150 ms target
-is still missed at 300 VUs because all 5 pods are on their CPU limit. Next: higher `maxReplicas` / limits on a
-real cluster, a read replica for cache misses, more consumers and partitions.
+Both changes matter: the Redis cache (A -> C) gave about 2.7x throughput and 2.2x lower p95 and took the load
+off Postgres; the CPU-based HPA (C -> B) gave another 2.9x and 3x. Together: about 213 -> 1650 req/s and
+1.31 s -> 0.2 s at p95. The 150 ms target is still missed at 300 VUs because all 5 pods are on their CPU limit.
+Next: higher `maxReplicas` / limits on a real cluster, a read replica for cache misses, more consumers and
+partitions, and a test with a fixed request rate and many more distinct pastes.

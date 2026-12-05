@@ -1,0 +1,280 @@
+13:05:56
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        13m          65Mi            
+consumer-84fb7b8997-ts8bz   6m           25Mi            
+kafka-b88dd7b64-g5jf2       64m          435Mi           
+postgres-6f7bcdcf49-krzkc   2m           62Mi            
+redis-7884cdd485-sqkrj      9m           17Mi            
+13:06:01
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        8m           65Mi            
+consumer-84fb7b8997-ts8bz   5m           25Mi            
+kafka-b88dd7b64-g5jf2       58m          435Mi           
+postgres-6f7bcdcf49-krzkc   3m           62Mi            
+redis-7884cdd485-sqkrj      9m           17Mi            
+13:06:06
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        8m           65Mi            
+consumer-84fb7b8997-ts8bz   5m           25Mi            
+kafka-b88dd7b64-g5jf2       58m          435Mi           
+postgres-6f7bcdcf49-krzkc   3m           62Mi            
+redis-7884cdd485-sqkrj      9m           17Mi            
+13:06:11
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        8m           65Mi            
+consumer-84fb7b8997-ts8bz   5m           25Mi            
+kafka-b88dd7b64-g5jf2       58m          435Mi           
+postgres-6f7bcdcf49-krzkc   3m           62Mi            
+redis-7884cdd485-sqkrj      9m           17Mi            
+13:06:16
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        246m         72Mi            
+consumer-84fb7b8997-ts8bz   40m          26Mi            
+kafka-b88dd7b64-g5jf2       179m         467Mi           
+postgres-6f7bcdcf49-krzkc   60m          66Mi            
+redis-7884cdd485-sqkrj      14m          17Mi            
+13:06:21
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        246m         72Mi            
+consumer-84fb7b8997-ts8bz   40m          26Mi            
+kafka-b88dd7b64-g5jf2       179m         467Mi           
+postgres-6f7bcdcf49-krzkc   60m          66Mi            
+redis-7884cdd485-sqkrj      14m          17Mi            
+13:06:26
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        246m         72Mi            
+consumer-84fb7b8997-ts8bz   40m          26Mi            
+kafka-b88dd7b64-g5jf2       179m         467Mi           
+postgres-6f7bcdcf49-krzkc   60m          66Mi            
+redis-7884cdd485-sqkrj      14m          17Mi            
+13:06:31
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         73Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       118m         465Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:06:37
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         73Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       118m         465Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:06:42
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         73Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       118m         465Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:06:47
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         73Mi            
+consumer-84fb7b8997-ts8bz   65m          26Mi            
+kafka-b88dd7b64-g5jf2       171m         465Mi           
+postgres-6f7bcdcf49-krzkc   103m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:06:52
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         73Mi            
+consumer-84fb7b8997-ts8bz   65m          26Mi            
+kafka-b88dd7b64-g5jf2       171m         465Mi           
+postgres-6f7bcdcf49-krzkc   103m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:06:57
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         73Mi            
+consumer-84fb7b8997-ts8bz   65m          26Mi            
+kafka-b88dd7b64-g5jf2       171m         465Mi           
+postgres-6f7bcdcf49-krzkc   103m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:07:02
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       133m         466Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:07
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       133m         466Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:12
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       133m         466Mi           
+postgres-6f7bcdcf49-krzkc   88m          66Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:17
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       98m          474Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      28m          18Mi            
+13:07:22
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       98m          474Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      28m          18Mi            
+13:07:27
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       98m          474Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      28m          18Mi            
+13:07:32
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       107m         472Mi           
+postgres-6f7bcdcf49-krzkc   85m          67Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:37
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       107m         472Mi           
+postgres-6f7bcdcf49-krzkc   85m          67Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:42
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         75Mi            
+consumer-84fb7b8997-ts8bz   57m          26Mi            
+kafka-b88dd7b64-g5jf2       107m         472Mi           
+postgres-6f7bcdcf49-krzkc   85m          67Mi            
+redis-7884cdd485-sqkrj      27m          17Mi            
+13:07:48
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         76Mi            
+consumer-84fb7b8997-ts8bz   61m          26Mi            
+kafka-b88dd7b64-g5jf2       68m          472Mi           
+postgres-6f7bcdcf49-krzkc   89m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:07:53
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         76Mi            
+consumer-84fb7b8997-ts8bz   61m          26Mi            
+kafka-b88dd7b64-g5jf2       68m          472Mi           
+postgres-6f7bcdcf49-krzkc   89m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:07:58
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        499m         76Mi            
+consumer-84fb7b8997-ts8bz   61m          26Mi            
+kafka-b88dd7b64-g5jf2       68m          472Mi           
+postgres-6f7bcdcf49-krzkc   89m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:03
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         76Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       66m          473Mi           
+postgres-6f7bcdcf49-krzkc   93m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:08
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         76Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       66m          473Mi           
+postgres-6f7bcdcf49-krzkc   93m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:13
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         76Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       66m          473Mi           
+postgres-6f7bcdcf49-krzkc   93m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:18
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         77Mi            
+consumer-84fb7b8997-ts8bz   58m          26Mi            
+kafka-b88dd7b64-g5jf2       84m          472Mi           
+postgres-6f7bcdcf49-krzkc   125m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:23
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         77Mi            
+consumer-84fb7b8997-ts8bz   58m          26Mi            
+kafka-b88dd7b64-g5jf2       84m          472Mi           
+postgres-6f7bcdcf49-krzkc   125m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:28
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        500m         77Mi            
+consumer-84fb7b8997-ts8bz   58m          26Mi            
+kafka-b88dd7b64-g5jf2       84m          472Mi           
+postgres-6f7bcdcf49-krzkc   125m         68Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:08:33
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       93m          486Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      30m          17Mi            
+13:08:38
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       93m          486Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      30m          17Mi            
+13:08:43
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   60m          26Mi            
+kafka-b88dd7b64-g5jf2       93m          486Mi           
+postgres-6f7bcdcf49-krzkc   105m         67Mi            
+redis-7884cdd485-sqkrj      30m          17Mi            
+13:08:49
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       152m         490Mi           
+postgres-6f7bcdcf49-krzkc   100m         67Mi            
+redis-7884cdd485-sqkrj      31m          18Mi            
+13:08:54
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       152m         490Mi           
+postgres-6f7bcdcf49-krzkc   100m         67Mi            
+redis-7884cdd485-sqkrj      31m          18Mi            
+13:08:59
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        501m         77Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       152m         490Mi           
+postgres-6f7bcdcf49-krzkc   100m         67Mi            
+redis-7884cdd485-sqkrj      31m          18Mi            
+13:09:04
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        496m         76Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       124m         475Mi           
+postgres-6f7bcdcf49-krzkc   95m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:09:09
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        496m         76Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       124m         475Mi           
+postgres-6f7bcdcf49-krzkc   95m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
+13:09:14
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-7c469f47bf-n8dxs        496m         76Mi            
+consumer-84fb7b8997-ts8bz   67m          26Mi            
+kafka-b88dd7b64-g5jf2       124m         475Mi           
+postgres-6f7bcdcf49-krzkc   95m          67Mi            
+redis-7884cdd485-sqkrj      28m          17Mi            
