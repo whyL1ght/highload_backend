@@ -1,0 +1,7 @@
+# kind cluster that exposes the api on localhost:8080 (no port-forward, it would be the bottleneck)
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - {containerPort: 30080, hostPort: 8080}

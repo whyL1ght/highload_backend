@@ -1,0 +1,244 @@
+{
+    "metrics": {
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 0,
+            "avg": 0,
+            "med": 0,
+            "p(90)": 0
+        },
+        "iterations": {
+            "count": 312613,
+            "rate": 1735.2575091936098
+        },
+        "http_reqs": {
+            "count": 312713,
+            "rate": 1735.8125908790144
+        },
+        "data_received": {
+            "count": 361106522,
+            "rate": 2004436.1684232182
+        },
+        "iteration_duration": {
+            "p(90)": 172.67817500000004,
+            "p(95)": 195.342175,
+            "p(99)": 295.61232495999997,
+            "max": 2970.123625,
+            "avg": 65.15978791607546,
+            "med": 65.376834
+        },
+        "http_req_duration": {
+            "avg": 65.06208771941053,
+            "med": 65.167,
+            "p(90)": 172.55200000000002,
+            "p(95)": 195.24939999999998,
+            "p(99)": 295.51088000000004,
+            "max": 2969.931,
+            "thresholds": {
+                "p(95)<150": true
+            }
+        },
+        "http_req_receiving": {
+            "avg": 1.5038691036189278,
+            "med": 0.04,
+            "p(90)": 1.003,
+            "p(95)": 2.247,
+            "p(99)": 74.23388,
+            "max": 396.261
+        },
+        "data_sent": {
+            "count": 27230875,
+            "rate": 151153.59990039616
+        },
+        "http_req_waiting": {
+            "p(99)": 294.50816,
+            "max": 2969.87,
+            "avg": 63.549963554441824,
+            "med": 40.378,
+            "p(90)": 156.6548000000003,
+            "p(95)": 194.43439999999998
+        },
+        "http_req_blocked": {
+            "avg": 0.0028266941252755463,
+            "med": 0.002,
+            "p(90)": 0.004,
+            "p(95)": 0.005,
+            "p(99)": 0.014,
+            "max": 17.848
+        },
+        "http_req_connecting": {
+            "max": 3.512,
+            "avg": 0.0003639343423522528,
+            "med": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0
+        },
+        "http_req_sending": {
+            "p(99)": 0.038,
+            "max": 10.934,
+            "avg": 0.008255061350182788,
+            "med": 0.006,
+            "p(90)": 0.015,
+            "p(95)": 0.019
+        },
+        "vus": {
+            "value": 3,
+            "min": 1,
+            "max": 299
+        },
+        "vus_max": {
+            "value": 300,
+            "min": 300,
+            "max": 300
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 65.06208771941053,
+            "med": 65.167,
+            "p(90)": 172.55200000000002,
+            "p(95)": 195.24939999999998,
+            "p(99)": 295.51088000000004,
+            "max": 2969.931
+        },
+        "checks": {
+            "passes": 312613,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 312713,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        }
+    },
+    "setup_data": {
+        "ids": [
+            "BacRcTx8",
+            "xHoXOjsj",
+            "dSKrVu0O",
+            "3YsmFdf2",
+            "6l4xOVfW",
+            "4sbSeoFG",
+            "RE7jjQLF",
+            "IV2AjRoT",
+            "2Tl8iPIA",
+            "OOr5hxOw",
+            "9bkalaKw",
+            "01iVivtY",
+            "F1GBghMs",
+            "uxaAFFUh",
+            "LFMIyI43",
+            "7avk3189",
+            "QQFxtsFe",
+            "yt06gmP9",
+            "2nwtF9BX",
+            "nH8DyE9V",
+            "7gbWNMJL",
+            "XXIblZcF",
+            "kGHIz2TH",
+            "ZxR4wjt2",
+            "cXVHlA4D",
+            "YDrGBKSY",
+            "TMAbvaYk",
+            "ztMsPX0b",
+            "8164P3v2",
+            "nBQgppCE",
+            "icjlCZ3y",
+            "8TuPK2mE",
+            "WHf7jH3F",
+            "dYTuUPrV",
+            "GYjKBoAa",
+            "z5k8ZlKV",
+            "dRMGIFZd",
+            "yn7CIaOR",
+            "gE5UMaDe",
+            "naNwnR3c",
+            "K34uret5",
+            "CRbSxIZY",
+            "1k0jMbQ4",
+            "WRTyhoTN",
+            "V8Ez7Bcj",
+            "mrgqIaKQ",
+            "the6rWzG",
+            "NavMbF36",
+            "Pe3qMD05",
+            "prNBKZLG",
+            "sPh8xKZP",
+            "0j4cRnVS",
+            "0KZ0Hm3u",
+            "FWrg6Hmf",
+            "EUPcfDpb",
+            "qqhr5A2x",
+            "IHrst2nI",
+            "XmfWGCX2",
+            "pR5oAt2d",
+            "gB6myL5T",
+            "feqLzPaK",
+            "IORZasag",
+            "e20Bd0ql",
+            "UfrDBFs7",
+            "t3gojIbk",
+            "NI9nDKpG",
+            "gLAFJDgC",
+            "RjvDglRv",
+            "zr6wtLZK",
+            "U2GN3PaQ",
+            "neqeEiW7",
+            "qwEj7u8I",
+            "NKqMstXa",
+            "oG5IUVO7",
+            "g65IinSh",
+            "iePTG9rM",
+            "i3znKIBX",
+            "zViE546M",
+            "TRvSjx8a",
+            "Ljy82ndu",
+            "FEQ0FTgd",
+            "gNO8lr8h",
+            "C20YXQ6A",
+            "n2lvhd3C",
+            "V0o9rffa",
+            "D3sFPzKU",
+            "8m533JKP",
+            "GQLKZM86",
+            "uPwqxVMx",
+            "2lD2ykKW",
+            "S1qAEqM9",
+            "qbD54nGG",
+            "I5rGoe1e",
+            "TVSSRA7k",
+            "vf09Oxxu",
+            "KWafti3G",
+            "9JB1ULT5",
+            "bwt2PcLK",
+            "t61xVkSe",
+            "6LvjdQfD"
+        ]
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "ok": {
+                "id": "2385b52f13b6c5244d846734f1757fa3",
+                "passes": 296971,
+                "fails": 0,
+                "name": "ok",
+                "path": "::ok"
+            },
+            "created": {
+                "fails": 0,
+                "name": "created",
+                "path": "::created",
+                "id": "e26a6144a84abb127f65c1e5808b420c",
+                "passes": 15642
+            }
+        }
+    }
+}

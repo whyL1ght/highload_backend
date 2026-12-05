@@ -1,0 +1,440 @@
+09:08:49
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        67m          65Mi            
+consumer-84fb7b8997-ts8bz   20m          17Mi            
+kafka-b88dd7b64-g5jf2       72m          440Mi           
+postgres-6f7bcdcf49-krzkc   3m           40Mi            
+redis-7884cdd485-g8sjm      10m          6Mi             
+api   Deployment/api   cpu: <unknown>/50%   1     5     1     28s
+09:08:55
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        67m          65Mi            
+consumer-84fb7b8997-ts8bz   20m          17Mi            
+kafka-b88dd7b64-g5jf2       72m          440Mi           
+postgres-6f7bcdcf49-krzkc   3m           40Mi            
+redis-7884cdd485-g8sjm      10m          6Mi             
+api   Deployment/api   cpu: <unknown>/50%   1     5     1     33s
+09:09:00
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        5m           65Mi            
+consumer-84fb7b8997-ts8bz   21m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          456Mi           
+postgres-6f7bcdcf49-krzkc   9m           42Mi            
+redis-7884cdd485-g8sjm      18m          6Mi             
+api   Deployment/api   cpu: <unknown>/50%   1     5     1     38s
+09:09:05
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        5m           65Mi            
+consumer-84fb7b8997-ts8bz   21m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          456Mi           
+postgres-6f7bcdcf49-krzkc   9m           42Mi            
+redis-7884cdd485-g8sjm      18m          6Mi             
+api   Deployment/api   cpu: <unknown>/50%   1     5     1     43s
+09:09:10
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        5m           65Mi            
+consumer-84fb7b8997-ts8bz   21m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          456Mi           
+postgres-6f7bcdcf49-krzkc   9m           42Mi            
+redis-7884cdd485-g8sjm      18m          6Mi             
+api   Deployment/api   cpu: 2%/50%   1     5     1     48s
+09:09:15
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        472m         73Mi            
+consumer-84fb7b8997-ts8bz   21m          18Mi            
+kafka-b88dd7b64-g5jf2       146m         442Mi           
+postgres-6f7bcdcf49-krzkc   79m          44Mi            
+redis-7884cdd485-g8sjm      28m          6Mi             
+api   Deployment/api   cpu: 2%/50%   1     5     1     53s
+09:09:20
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        472m         73Mi            
+consumer-84fb7b8997-ts8bz   21m          18Mi            
+kafka-b88dd7b64-g5jf2       146m         442Mi           
+postgres-6f7bcdcf49-krzkc   79m          44Mi            
+redis-7884cdd485-g8sjm      28m          6Mi             
+api   Deployment/api   cpu: 2%/50%   1     5     1     58s
+09:09:26
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        503m         73Mi            
+consumer-84fb7b8997-ts8bz   57m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   90m          45Mi            
+redis-7884cdd485-g8sjm      26m          6Mi             
+api   Deployment/api   cpu: 236%/50%   1     5     1     64s
+09:09:31
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        503m         73Mi            
+consumer-84fb7b8997-ts8bz   57m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   90m          45Mi            
+redis-7884cdd485-g8sjm      26m          6Mi             
+api   Deployment/api   cpu: 236%/50%   1     5     1     69s
+09:09:36
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-bf8x9        503m         73Mi            
+consumer-84fb7b8997-ts8bz   57m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   90m          45Mi            
+redis-7884cdd485-g8sjm      26m          6Mi             
+api   Deployment/api   cpu: 236%/50%   1     5     1     74s
+09:09:41
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        352m         69Mi            
+api-594858b8c6-bf8x9        498m         74Mi            
+api-594858b8c6-h5gl9        380m         69Mi            
+api-594858b8c6-jwgq8        188m         68Mi            
+api-594858b8c6-z2qd5        98m          65Mi            
+consumer-84fb7b8997-ts8bz   58m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   182m         46Mi            
+redis-7884cdd485-g8sjm      56m          6Mi             
+api   Deployment/api   cpu: 251%/50%   1     5     5     79s
+09:09:46
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        352m         69Mi            
+api-594858b8c6-bf8x9        498m         74Mi            
+api-594858b8c6-h5gl9        380m         69Mi            
+api-594858b8c6-jwgq8        188m         68Mi            
+api-594858b8c6-z2qd5        98m          65Mi            
+consumer-84fb7b8997-ts8bz   58m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   182m         46Mi            
+redis-7884cdd485-g8sjm      56m          6Mi             
+api   Deployment/api   cpu: 251%/50%   1     5     5     84s
+09:09:51
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        352m         69Mi            
+api-594858b8c6-bf8x9        498m         74Mi            
+api-594858b8c6-h5gl9        380m         69Mi            
+api-594858b8c6-jwgq8        188m         68Mi            
+api-594858b8c6-z2qd5        98m          65Mi            
+consumer-84fb7b8997-ts8bz   58m          18Mi            
+kafka-b88dd7b64-g5jf2       74m          441Mi           
+postgres-6f7bcdcf49-krzkc   182m         46Mi            
+redis-7884cdd485-g8sjm      56m          6Mi             
+api   Deployment/api   cpu: 251%/50%   1     5     5     90s
+09:09:57
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        489m         72Mi            
+api-594858b8c6-bf8x9        495m         75Mi            
+api-594858b8c6-h5gl9        488m         72Mi            
+api-594858b8c6-jwgq8        489m         72Mi            
+api-594858b8c6-z2qd5        322m         68Mi            
+consumer-84fb7b8997-ts8bz   166m         18Mi            
+kafka-b88dd7b64-g5jf2       161m         387Mi           
+postgres-6f7bcdcf49-krzkc   324m         54Mi            
+redis-7884cdd485-g8sjm      101m         6Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     95s
+09:10:02
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        489m         72Mi            
+api-594858b8c6-bf8x9        495m         75Mi            
+api-594858b8c6-h5gl9        488m         72Mi            
+api-594858b8c6-jwgq8        489m         72Mi            
+api-594858b8c6-z2qd5        322m         68Mi            
+consumer-84fb7b8997-ts8bz   166m         18Mi            
+kafka-b88dd7b64-g5jf2       161m         387Mi           
+postgres-6f7bcdcf49-krzkc   324m         54Mi            
+redis-7884cdd485-g8sjm      101m         6Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     100s
+09:10:07
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        489m         72Mi            
+api-594858b8c6-bf8x9        495m         75Mi            
+api-594858b8c6-h5gl9        488m         72Mi            
+api-594858b8c6-jwgq8        489m         72Mi            
+api-594858b8c6-z2qd5        322m         68Mi            
+consumer-84fb7b8997-ts8bz   166m         18Mi            
+kafka-b88dd7b64-g5jf2       161m         387Mi           
+postgres-6f7bcdcf49-krzkc   324m         54Mi            
+redis-7884cdd485-g8sjm      101m         6Mi             
+api   Deployment/api   cpu: 228%/50%   1     5     5     105s
+09:10:13
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        494m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        478m         70Mi            
+consumer-84fb7b8997-ts8bz   216m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         395Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      105m         7Mi             
+api   Deployment/api   cpu: 228%/50%   1     5     5     111s
+09:10:18
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        494m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        478m         70Mi            
+consumer-84fb7b8997-ts8bz   216m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         395Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      105m         7Mi             
+api   Deployment/api   cpu: 228%/50%   1     5     5     116s
+09:10:23
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        494m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        478m         70Mi            
+consumer-84fb7b8997-ts8bz   216m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         395Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      105m         7Mi             
+api   Deployment/api   cpu: 246%/50%   1     5     5     2m1s
+09:10:28
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        500m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        499m         72Mi            
+consumer-84fb7b8997-ts8bz   212m         18Mi            
+kafka-b88dd7b64-g5jf2       272m         396Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 246%/50%   1     5     5     2m6s
+09:10:33
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        500m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        499m         72Mi            
+consumer-84fb7b8997-ts8bz   212m         18Mi            
+kafka-b88dd7b64-g5jf2       272m         396Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 246%/50%   1     5     5     2m12s
+09:10:39
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         73Mi            
+api-594858b8c6-bf8x9        500m         75Mi            
+api-594858b8c6-h5gl9        498m         73Mi            
+api-594858b8c6-jwgq8        499m         73Mi            
+api-594858b8c6-z2qd5        499m         72Mi            
+consumer-84fb7b8997-ts8bz   212m         18Mi            
+kafka-b88dd7b64-g5jf2       272m         396Mi           
+postgres-6f7bcdcf49-krzkc   435m         57Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m17s
+09:10:44
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        498m         74Mi            
+api-594858b8c6-bf8x9        498m         75Mi            
+api-594858b8c6-h5gl9        501m         73Mi            
+api-594858b8c6-jwgq8        500m         73Mi            
+api-594858b8c6-z2qd5        498m         73Mi            
+consumer-84fb7b8997-ts8bz   209m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         396Mi           
+postgres-6f7bcdcf49-krzkc   489m         58Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m22s
+09:10:49
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        498m         74Mi            
+api-594858b8c6-bf8x9        498m         75Mi            
+api-594858b8c6-h5gl9        501m         73Mi            
+api-594858b8c6-jwgq8        500m         73Mi            
+api-594858b8c6-z2qd5        498m         73Mi            
+consumer-84fb7b8997-ts8bz   209m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         396Mi           
+postgres-6f7bcdcf49-krzkc   489m         58Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m27s
+09:10:54
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        498m         74Mi            
+api-594858b8c6-bf8x9        498m         75Mi            
+api-594858b8c6-h5gl9        501m         73Mi            
+api-594858b8c6-jwgq8        500m         73Mi            
+api-594858b8c6-z2qd5        498m         73Mi            
+consumer-84fb7b8997-ts8bz   209m         18Mi            
+kafka-b88dd7b64-g5jf2       260m         396Mi           
+postgres-6f7bcdcf49-krzkc   489m         58Mi            
+redis-7884cdd485-g8sjm      107m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m33s
+09:11:00
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        498m         74Mi            
+api-594858b8c6-bf8x9        501m         75Mi            
+api-594858b8c6-h5gl9        499m         74Mi            
+api-594858b8c6-jwgq8        499m         74Mi            
+api-594858b8c6-z2qd5        494m         74Mi            
+consumer-84fb7b8997-ts8bz   198m         18Mi            
+kafka-b88dd7b64-g5jf2       211m         397Mi           
+postgres-6f7bcdcf49-krzkc   557m         62Mi            
+redis-7884cdd485-g8sjm      113m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m38s
+09:11:05
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        498m         74Mi            
+api-594858b8c6-bf8x9        501m         75Mi            
+api-594858b8c6-h5gl9        499m         74Mi            
+api-594858b8c6-jwgq8        499m         74Mi            
+api-594858b8c6-z2qd5        494m         74Mi            
+consumer-84fb7b8997-ts8bz   198m         18Mi            
+kafka-b88dd7b64-g5jf2       211m         397Mi           
+postgres-6f7bcdcf49-krzkc   557m         62Mi            
+redis-7884cdd485-g8sjm      113m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m43s
+09:11:10
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        452m         75Mi            
+api-594858b8c6-bf8x9        446m         77Mi            
+api-594858b8c6-h5gl9        413m         74Mi            
+api-594858b8c6-jwgq8        451m         74Mi            
+api-594858b8c6-z2qd5        430m         74Mi            
+consumer-84fb7b8997-ts8bz   178m         18Mi            
+kafka-b88dd7b64-g5jf2       211m         397Mi           
+postgres-6f7bcdcf49-krzkc   642m         60Mi            
+redis-7884cdd485-g8sjm      102m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m48s
+09:11:15
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        452m         75Mi            
+api-594858b8c6-bf8x9        446m         77Mi            
+api-594858b8c6-h5gl9        413m         74Mi            
+api-594858b8c6-jwgq8        451m         74Mi            
+api-594858b8c6-z2qd5        430m         74Mi            
+consumer-84fb7b8997-ts8bz   178m         18Mi            
+kafka-b88dd7b64-g5jf2       211m         397Mi           
+postgres-6f7bcdcf49-krzkc   642m         60Mi            
+redis-7884cdd485-g8sjm      102m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m54s
+09:11:21
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        452m         75Mi            
+api-594858b8c6-bf8x9        446m         77Mi            
+api-594858b8c6-h5gl9        413m         74Mi            
+api-594858b8c6-jwgq8        451m         74Mi            
+api-594858b8c6-z2qd5        430m         74Mi            
+consumer-84fb7b8997-ts8bz   178m         18Mi            
+kafka-b88dd7b64-g5jf2       211m         397Mi           
+postgres-6f7bcdcf49-krzkc   642m         60Mi            
+redis-7884cdd485-g8sjm      102m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     2m59s
+09:11:26
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        499m         75Mi            
+api-594858b8c6-bf8x9        499m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        499m         74Mi            
+api-594858b8c6-z2qd5        499m         74Mi            
+consumer-84fb7b8997-ts8bz   191m         18Mi            
+kafka-b88dd7b64-g5jf2       223m         401Mi           
+postgres-6f7bcdcf49-krzkc   592m         64Mi            
+redis-7884cdd485-g8sjm      130m         7Mi             
+api   Deployment/api   cpu: 219%/50%   1     5     5     3m4s
+09:11:31
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        499m         75Mi            
+api-594858b8c6-bf8x9        499m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        499m         74Mi            
+api-594858b8c6-z2qd5        499m         74Mi            
+consumer-84fb7b8997-ts8bz   191m         18Mi            
+kafka-b88dd7b64-g5jf2       223m         401Mi           
+postgres-6f7bcdcf49-krzkc   592m         64Mi            
+redis-7884cdd485-g8sjm      130m         7Mi             
+api   Deployment/api   cpu: 219%/50%   1     5     5     3m9s
+09:11:36
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        499m         75Mi            
+api-594858b8c6-bf8x9        499m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        499m         74Mi            
+api-594858b8c6-z2qd5        499m         74Mi            
+consumer-84fb7b8997-ts8bz   191m         18Mi            
+kafka-b88dd7b64-g5jf2       223m         401Mi           
+postgres-6f7bcdcf49-krzkc   592m         64Mi            
+redis-7884cdd485-g8sjm      130m         7Mi             
+api   Deployment/api   cpu: 219%/50%   1     5     5     3m14s
+09:11:41
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         75Mi            
+api-594858b8c6-bf8x9        501m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        500m         74Mi            
+api-594858b8c6-z2qd5        500m         74Mi            
+consumer-84fb7b8997-ts8bz   206m         18Mi            
+kafka-b88dd7b64-g5jf2       194m         400Mi           
+postgres-6f7bcdcf49-krzkc   556m         64Mi            
+redis-7884cdd485-g8sjm      120m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     3m20s
+09:11:47
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         75Mi            
+api-594858b8c6-bf8x9        501m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        500m         74Mi            
+api-594858b8c6-z2qd5        500m         74Mi            
+consumer-84fb7b8997-ts8bz   206m         18Mi            
+kafka-b88dd7b64-g5jf2       194m         400Mi           
+postgres-6f7bcdcf49-krzkc   556m         64Mi            
+redis-7884cdd485-g8sjm      120m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     3m25s
+09:11:52
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         75Mi            
+api-594858b8c6-bf8x9        501m         78Mi            
+api-594858b8c6-h5gl9        500m         74Mi            
+api-594858b8c6-jwgq8        500m         74Mi            
+api-594858b8c6-z2qd5        500m         74Mi            
+consumer-84fb7b8997-ts8bz   206m         18Mi            
+kafka-b88dd7b64-g5jf2       194m         400Mi           
+postgres-6f7bcdcf49-krzkc   556m         64Mi            
+redis-7884cdd485-g8sjm      120m         7Mi             
+api   Deployment/api   cpu: 249%/50%   1     5     5     3m30s
+09:11:57
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         74Mi            
+api-594858b8c6-bf8x9        449m         77Mi            
+api-594858b8c6-h5gl9        499m         75Mi            
+api-594858b8c6-jwgq8        332m         74Mi            
+api-594858b8c6-z2qd5        417m         74Mi            
+consumer-84fb7b8997-ts8bz   167m         18Mi            
+kafka-b88dd7b64-g5jf2       207m         401Mi           
+postgres-6f7bcdcf49-krzkc   369m         58Mi            
+redis-7884cdd485-g8sjm      69m          7Mi             
+api   Deployment/api   cpu: 250%/50%   1     5     5     3m35s
+09:12:02
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         74Mi            
+api-594858b8c6-bf8x9        449m         77Mi            
+api-594858b8c6-h5gl9        499m         75Mi            
+api-594858b8c6-jwgq8        332m         74Mi            
+api-594858b8c6-z2qd5        417m         74Mi            
+consumer-84fb7b8997-ts8bz   167m         18Mi            
+kafka-b88dd7b64-g5jf2       207m         401Mi           
+postgres-6f7bcdcf49-krzkc   369m         58Mi            
+redis-7884cdd485-g8sjm      69m          7Mi             
+api   Deployment/api   cpu: 250%/50%   1     5     5     3m40s
+09:12:07
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        500m         74Mi            
+api-594858b8c6-bf8x9        449m         77Mi            
+api-594858b8c6-h5gl9        499m         75Mi            
+api-594858b8c6-jwgq8        332m         74Mi            
+api-594858b8c6-z2qd5        417m         74Mi            
+consumer-84fb7b8997-ts8bz   167m         18Mi            
+kafka-b88dd7b64-g5jf2       207m         401Mi           
+postgres-6f7bcdcf49-krzkc   369m         58Mi            
+redis-7884cdd485-g8sjm      69m          7Mi             
+api   Deployment/api   cpu: 250%/50%   1     5     5     3m45s
+09:12:12
+NAME                        CPU(cores)   MEMORY(bytes)   
+api-594858b8c6-2cl4f        34m          79Mi            
+api-594858b8c6-bf8x9        13m          77Mi            
+api-594858b8c6-h5gl9        178m         74Mi            
+api-594858b8c6-jwgq8        21m          74Mi            
+api-594858b8c6-z2qd5        21m          74Mi            
+consumer-84fb7b8997-ts8bz   7m           18Mi            
+kafka-b88dd7b64-g5jf2       58m          401Mi           
+postgres-6f7bcdcf49-krzkc   10m          58Mi            
+redis-7884cdd485-g8sjm      10m          7Mi             
+api   Deployment/api   cpu: 219%/50%   1     5     5     3m50s

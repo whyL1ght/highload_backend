@@ -1,0 +1,244 @@
+{
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "ok": {
+                "path": "::ok",
+                "id": "2385b52f13b6c5244d846734f1757fa3",
+                "passes": 35696,
+                "fails": 96,
+                "name": "ok"
+            },
+            "created": {
+                "name": "created",
+                "path": "::created",
+                "id": "e26a6144a84abb127f65c1e5808b420c",
+                "passes": 1956,
+                "fails": 5
+            }
+        },
+        "name": ""
+    },
+    "metrics": {
+        "http_req_tls_handshaking": {
+            "p(99)": 0,
+            "max": 0,
+            "avg": 0,
+            "med": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "p(95)": 1306.6878,
+            "p(99)": 1504.21056,
+            "max": 15004.542,
+            "avg": 550.4647122553025,
+            "med": 395.251,
+            "p(90)": 1211.145
+        },
+        "checks": {
+            "passes": 37652,
+            "fails": 101,
+            "value": 0.9973247159166159
+        },
+        "http_req_failed": {
+            "fails": 37752,
+            "passes": 101,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0.002668216521808047
+        },
+        "data_received": {
+            "count": 43435904,
+            "rate": 241061.08624965066
+        },
+        "iteration_duration": {
+            "avg": 553.0317052673213,
+            "med": 396.394208,
+            "p(90)": 1211.9993164,
+            "p(95)": 1307.3287667999998,
+            "p(99)": 1505.30801516,
+            "max": 15005.642041
+        },
+        "http_req_duration": {
+            "p(90)": 1211.5888,
+            "p(95)": 1307.018,
+            "p(99)": 1505.02992,
+            "max": 15004.643,
+            "avg": 551.4111781893095,
+            "med": 395.53,
+            "thresholds": {
+                "p(95)<150": true
+            }
+        },
+        "iterations": {
+            "count": 37753,
+            "rate": 209.52203939816843
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 394.743,
+            "p(90)": 1210.6268,
+            "p(95)": 1305.32435,
+            "p(99)": 1497.30539,
+            "max": 1784.384,
+            "avg": 524.1699416454737
+        },
+        "http_req_receiving": {
+            "p(99)": 6.970079999999976,
+            "max": 92.894,
+            "avg": 0.9301527223733898,
+            "med": 0.074,
+            "p(90)": 0.748,
+            "p(95)": 1.2693999999999983
+        },
+        "data_sent": {
+            "rate": 18807.978708924562,
+            "count": 3388940
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 3.047,
+            "avg": 0.0036337410509074534,
+            "med": 0,
+            "p(90)": 0
+        },
+        "vus_max": {
+            "value": 300,
+            "min": 300,
+            "max": 300
+        },
+        "http_req_blocked": {
+            "avg": 0.008875069347209682,
+            "med": 0.003,
+            "p(90)": 0.006,
+            "p(95)": 0.007,
+            "p(99)": 0.12043999999999899,
+            "max": 7.395
+        },
+        "vus": {
+            "value": 3,
+            "min": 1,
+            "max": 300
+        },
+        "http_reqs": {
+            "count": 37853,
+            "rate": 210.07702056363388
+        },
+        "http_req_sending": {
+            "avg": 0.016313211634479546,
+            "med": 0.013,
+            "p(90)": 0.022,
+            "p(95)": 0.029,
+            "p(99)": 0.062,
+            "max": 3.177
+        }
+    },
+    "setup_data": {
+        "ids": [
+            "isXv4fQI",
+            "jiWk5FOh",
+            "MLgLRD1H",
+            "KNT0vyGs",
+            "fLc9MCMa",
+            "lgolCFpU",
+            "N8zCZetO",
+            "na4CHiM7",
+            "PPu7xcAH",
+            "dDyC2aMa",
+            "oh7pgUiN",
+            "zzEM2ni6",
+            "fJ5QpYpf",
+            "mOGqma3V",
+            "sjTA7ua0",
+            "YKbUhkI1",
+            "EuhO9BRS",
+            "Ga5DS8v0",
+            "fs1iUgFv",
+            "NrmTb9rv",
+            "6Kw90Rix",
+            "h5PXqoGn",
+            "KTiyt4nI",
+            "dZOShqpC",
+            "IHVWrxxH",
+            "Etm9r5Si",
+            "BFJtWA9t",
+            "tWnCat6I",
+            "cjBiMWeE",
+            "3t28612Q",
+            "I20YHa5q",
+            "sAT0DPjl",
+            "TRNd5rua",
+            "pGdrpLjN",
+            "L2iCCrjj",
+            "qWXQIJnT",
+            "TMUQMnnR",
+            "20DijhJj",
+            "jSoTgaa7",
+            "l8AE4yHx",
+            "FJhM6PkA",
+            "X1wKIzTY",
+            "VhEyIDqe",
+            "eR3YXHc4",
+            "GLBKOOP0",
+            "Kr6iYbwh",
+            "RkiiPWNh",
+            "PIqxWsCL",
+            "B1Fbr3ej",
+            "mtRdKIk0",
+            "NwUTf6Sc",
+            "IaIHUga7",
+            "AQroOrQ4",
+            "DcUSeWez",
+            "nFGn0wGW",
+            "f0eW4Nq8",
+            "nrftafrf",
+            "txcPlDrP",
+            "oUVR3uWy",
+            "ZhwqMxe3",
+            "z2RX9kJs",
+            "ltY1p7yF",
+            "u8xII6W7",
+            "JKjgvMj0",
+            "9F5BQIur",
+            "mtcHixgB",
+            "Jw63Hl4U",
+            "tIavVyvM",
+            "LJrieEqN",
+            "HrkgBJcE",
+            "8foBteVX",
+            "G9vj8R5F",
+            "ifHiU6RJ",
+            "tgh0PQdi",
+            "mfwcMlRN",
+            "NV4sTWde",
+            "e29JHWYm",
+            "PUPKag6H",
+            "svJiythc",
+            "WOs7Yhyj",
+            "2tVgP1Bq",
+            "Ae7pNbLm",
+            "epPtK66P",
+            "6S35Lri5",
+            "QnV1X8JO",
+            "IHRlasZR",
+            "1YZiwbuJ",
+            "HyBqmpMP",
+            "TJ8mED6m",
+            "OOCpNbFV",
+            "6lY5A24T",
+            "WilzC0Yy",
+            "coeRQyN7",
+            "6oBmsrKt",
+            "NaFRMfGY",
+            "vFqX9jMV",
+            "WvSsr4uF",
+            "g30ui8ga",
+            "YY6kvv0c",
+            "eQR9AHXi"
+        ]
+    }
+}
